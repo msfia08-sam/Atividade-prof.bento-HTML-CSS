@@ -4,113 +4,6 @@
   box-sizing: border-box;
 }
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  background-color: #fafafa;
-  color: #262626;
-  padding: 40px 20px;
-}
-
-
-.container {
-  max-width: 935px;
-  margin: 0 auto;
-}
-
-
-.profile-header {
-  text-align: center;
-  margin-bottom: 32px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid #dbdbdb;
-}
-
-.profile-header h1 {
-  font-size: 1.75rem;
-  font-weight: 600;
-  margin-bottom: 8px;
-}
-
-.profile-header p {
-  color: #737373;
-  font-size: 0.95rem;
-}
-
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-}
-
-
-.post-item {
-  position: relative;
-  aspect-ratio: 1 / 1
-  overflow: hidden;  
-  background-color: #efefef;
-  cursor: pointer;
-}
-
-.post-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; 
-  display: block;
-  transition: transform 0.4s ease;
-}
-
-
-.overlay {
-  position: absolute;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.45);
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 600;
-  font-size: 1.05rem;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-
-.post-item:hover img {
-  transform: scale(1.08); 
-}
-
-.post-item:hover .overlay {
-  opacity: 1; 
-}
-
-
-@media (max-width: 768px) {
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 4px;
-  }
-}
-
-@media (max-width: 480px) {
-  body {
-    padding: 20px 10px;
-  }
-
-  .gallery-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-}
-
-
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 
 body {
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -118,17 +11,6 @@ body {
   color: #1f2937;
   padding: 30px 16px;
   min-height: 100vh;
-}
-
-
-body > h1 {
-  text-align: center;
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: 2px;
-  color: #6b21a8;
-  margin-bottom: 24px;
-  text-transform: uppercase;
 }
 
 
@@ -277,11 +159,6 @@ body > h1 {
 
   .gallery-grid {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 14px
   }
 }
-.post-item{position:relative;overflow:hidden;aspect-ratio:1/1}
-.post-item img{width:100%;height:100%;object-fit:cover;display:block}
-.overlay{position:absolute;inset:0;background:rgba(59,7,100,0.65);opacity:0;display:flex;align-items:center;justify-content:center;color:white}
-.post-item:hover .overlay{opacity:1}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
